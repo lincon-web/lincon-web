@@ -1,75 +1,108 @@
-## Hi There!!!
 
-<!--
-**lincon-web
 <h1 align="center">Hi, I'm Lincon Muasa 👋</h1>
 
-<p align="center">
-  <strong>Entry-Level Software Developer | Artificial Intelligence & Generative AI</strong>
-</p>
+<h3 align="center">
+  Entry-Level Software Developer | Junior Generative AI & Prompt Engineer
+</h3>
 
 <p align="center">
-  Building practical software solutions and exploring how artificial intelligence can solve real-world problems.
+  Crafting AI-powered solutions, building automation workflows,
+  and exploring artificial intelligence through practical projects.
 </p>
 
 ---
 
-### About Me
+## About Me
 
-I'm an aspiring software developer and third-year Biochemistry student at Kenyatta University, interested in software engineering, artificial intelligence, and the development of intelligent applications.
+I'm an entry-level software developer and junior Generative AI and Prompt Engineer interested in building practical software solutions and exploring the possibilities of artificial intelligence.
 
-I enjoy learning how technologies work, experimenting with new ideas, and turning concepts into functional projects through independent development.
+I enjoy turning ideas into functional applications, experimenting with AI technologies, and crafting automation workflows that make tasks more efficient.
 
-My current interests include:
+Alongside my independent development work, I'm pursuing a Bachelor of Science in Biochemistry at Kenyatta University, where I continue developing my analytical thinking and problem-solving skills.
 
-- Software development and application engineering
-- Artificial Intelligence and Generative AI
-- Large Language Models and Prompt Engineering
-- AI API integration and intelligent applications
-- Continuous learning and practical problem-solving
+My current focus includes:
 
-### Featured Projects
+- Building AI-powered applications and automation workflows.
+- Developing practical software solutions using modern technologies.
+- Exploring Generative AI, Large Language Models (LLMs), and prompt engineering.
+- Strengthening my foundations in Machine Learning and Deep Learning.
+- Learning by experimenting, building projects, and solving practical problems.
 
-| Project | Description |
-|---|---|
-| **PromptCraft** | An AI-powered platform for creating, optimizing, and evaluating prompts. |
-| **AXION** | A personal AI assistant with Groq API integration and conversation management. |
-| **TaskForge** | A productivity and task management application for organizing daily priorities. |
+## Featured Projects
 
-### Technical Skills
+### PromptCraft
+An AI-powered prompt engineering platform for creating, optimizing, and evaluating prompts using multiple AI providers and prompting strategies.
 
-**Languages:** Python, JavaScript, TypeScript, HTML5, CSS3
+**Technologies:** Python, FastAPI, JavaScript, AI API Integration.
 
-**Frameworks & Backend:** React, FastAPI
+[Explore PromptCraft](https://lincon-web.github.io/promptcraft/)
 
-**Databases:** SQL, SQLite, Supabase
+### AXION
+A personal AI assistant featuring AI-generated responses through Groq API integration, user authentication, and conversation management.
 
-**Tools & Technologies:** Git, GitHub, REST APIs, AI API Integration, Prompt Engineering
+**Technologies:** Python, FastAPI, JavaScript, React, Groq API.
 
-### Currently Learning
+[Explore AXION](https://axion-ai-assistant.vercel.app/)
 
-Deepening my foundations in software development, artificial intelligence, machine learning, and generative AI while building practical applications.
+### TaskForge
+A productivity and task management application designed to help users organize daily priorities, manage tasks, and stay focused.
 
-### Connect With Me
+**Technologies:** React, JavaScript, Supabase.
+
+[Explore TaskForge](https://taskforgeworkspace.vercel.app/)
+
+## Technical Skills
+
+**Programming Languages**
+
+Python · JavaScript · TypeScript · HTML5 · CSS3
+
+**Frontend Development**
+
+React · HTML5 · CSS3 · Responsive UI Development
+
+**Backend Development**
+
+FastAPI · REST APIs · SQL · SQLite
+
+**Databases & Tools**
+
+Supabase · Git · GitHub
+
+**Artificial Intelligence**
+
+Generative AI · Prompt Engineering · AI API Integration · Groq API · AI Application Development
+
+## Currently Learning & Exploring
+
+I'm continuously strengthening my technical foundations and expanding my understanding of artificial intelligence.
+
+Areas I'm particularly interested in:
+
+- Machine Learning
+- Deep Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Agentic Workflows
+- AI Automation and Workflow Design
+- AI Application Development
+
+My approach is to understand the underlying concepts, experiment with the technology, and reinforce my learning by building practical projects.
+
+## Education
+
+**Kenyatta University**
+
+Bachelor of Science in Biochemistry
+
+## Let's Connect
 
 - **LinkedIn:** [Lincon Muasa](https://www.linkedin.com/in/lincon-muasa/)
-- **Portfolio:** [Visit my portfolio](https://lincon-web.github.io/)
+- **Portfolio:** [Visit my website](https://lincon-web.github.io/)
 
 ---
 
 <p align="center">
-  <i>Build. Learn. Innovate.</i>
+  <strong>Build. Learn. Innovate.</strong>
 </p>
-/lincon-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
